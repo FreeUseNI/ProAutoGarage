@@ -1,0 +1,1086 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ProAuto Garage - Expert Auto Repair & Service</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Preloader -->
+    <div class="preloader" id="preloader">
+        <div class="loader-wrapper">
+            <div class="car-loader">
+                <i class="fas fa-car-side"></i>
+            </div>
+            <div class="loader-road">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <div class="loader-text">ProAuto Garage</div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo">
+                <i class="fas fa-car-side"></i>
+                <span>ProAuto</span>
+            </a>
+            <div class="nav-menu" id="nav-menu">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#services" class="nav-link">Services</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#gallery" class="nav-link">Gallery</a>
+                <a href="#pricing" class="nav-link">Pricing</a>
+                <a href="#team" class="nav-link">Team</a>
+                <a href="#testimonials" class="nav-link">Reviews</a>
+                <a href="#contact" class="nav-link">Contact</a>
+                <a href="#appointment" class="nav-link nav-cta">
+                    <i class="fas fa-calendar-alt"></i> Book Now
+                </a>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-bg">
+            <img src="https://images.unsplash.com/photo-1625047509168-a7026f36de04?w=1920&auto=format&fit=crop&q=80" alt="Auto Shop Background">
+            <div class="hero-overlay"></div>
+        </div>
+        
+        <div class="hero-particles">
+            <span></span><span></span><span></span><span></span><span></span>
+        </div>
+
+        <div class="hero-content">
+            <div class="hero-text">
+                <div class="hero-badge">
+                    <i class="fas fa-star"></i>
+                    <span>24/7 Emergency Service Available</span>
+                </div>
+                <h1 class="hero-title">
+                    Expert Auto Repair
+                    <span class="accent">You Can Trust</span>
+                </h1>
+                <p class="hero-description">
+                    Professional automotive service with over 20 years of experience. 
+                    We fix it right the first time, every time. Your satisfaction is our priority.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#appointment" class="btn btn-primary">
+                        <i class="fas fa-calendar-check"></i>
+                        <span>Book Service</span>
+                    </a>
+                    <a href="tel:+15551234567" class="btn btn-secondary">
+                        <i class="fas fa-phone-alt"></i>
+                        <span>Call Now</span>
+                    </a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <div class="stat-icon"><i class="fas fa-users"></i></div>
+                        <div class="stat-info">
+                            <span class="stat-number" data-target="15000">0</span>
+                            <span class="stat-label">Happy Customers</span>
+                        </div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-icon"><i class="fas fa-award"></i></div>
+                        <div class="stat-info">
+                            <span class="stat-number" data-target="20">0</span>
+                            <span class="stat-label">Years Experience</span>
+                        </div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-icon"><i class="fas fa-user-tie"></i></div>
+                        <div class="stat-info">
+                            <span class="stat-number" data-target="50">0</span>
+                            <span class="stat-label">Expert Mechanics</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="hero-img-wrapper">
+                    <img src="https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?w=600&auto=format&fit=crop&q=80" alt="Mechanic at Work">
+                    <div class="hero-img-badge">
+                        <i class="fas fa-shield-alt"></i>
+                        <span>100% Guaranteed</span>
+                    </div>
+                </div>
+                <div class="float-card card-1">
+                    <div class="float-icon"><i class="fas fa-certificate"></i></div>
+                    <div class="float-text">
+                        <strong>ASE Certified</strong>
+                        <span>Professional Team</span>
+                    </div>
+                </div>
+                <div class="float-card card-2">
+                    <div class="float-icon"><i class="fas fa-tools"></i></div>
+                    <div class="float-text">
+                        <strong>Latest Equipment</strong>
+                        <span>Modern Technology</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <a href="#services" class="scroll-indicator">
+            <span>Scroll Down</span>
+            <i class="fas fa-chevron-down"></i>
+        </a>
+    </section>
+
+    <!-- Features Bar -->
+    <section class="features-bar">
+        <div class="container">
+            <div class="feature-item">
+                <div class="feature-icon">
+                    <i class="fas fa-certificate"></i>
+                </div>
+                <div class="feature-text">
+                    <h3>Certified Service</h3>
+                    <p>ASE Certified Technicians</p>
+                </div>
+            </div>
+            <div class="feature-item">
+                <div class="feature-icon">
+                    <i class="fas fa-clock"></i>
+                </div>
+                <div class="feature-text">
+                    <h3>Quick Service</h3>
+                    <p>Same Day Available</p>
+                </div>
+            </div>
+            <div class="feature-item">
+                <div class="feature-icon">
+                    <i class="fas fa-hand-holding-usd"></i>
+                </div>
+                <div class="feature-text">
+                    <h3>Fair Pricing</h3>
+                    <p>No Hidden Charges</p>
+                </div>
+            </div>
+            <div class="feature-item">
+                <div class="feature-icon">
+                    <i class="fas fa-shield-alt"></i>
+                </div>
+                <div class="feature-text">
+                    <h3>Warranty</h3>
+                    <p>12 Month Guarantee</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Our Services</span>
+                <h2 class="section-title">Professional Auto Services</h2>
+                <p class="section-desc">Complete automotive solutions for all makes and models</p>
+            </div>
+            
+            <div class="services-grid">
+                <!-- Service 1 -->
+                <div class="service-card" data-aos="fade-up">
+                    <div class="service-image">
+                        <img src="https://images.unsplash.com/photo-1487754180451-c456f719a1fc?w=400&auto=format&fit=crop&q=80" alt="Oil Change Service">
+                        <div class="service-tag">Popular</div>
+                    </div>
+                    <div class="service-content">
+                        <div class="service-icon">
+                            <i class="fas fa-oil-can"></i>
+                        </div>
+                        <h3>Oil Change</h3>
+                        <p>Keep your engine running smoothly with our premium oil change service.</p>
+                        <ul class="service-list">
+                            <li><i class="fas fa-check"></i> Synthetic & Conventional</li>
+                            <li><i class="fas fa-check"></i> Filter Replacement</li>
+                            <li><i class="fas fa-check"></i> 21-Point Inspection</li>
+                        </ul>
+                        <div class="service-footer">
+                            <span class="service-price">From <strong>$39.99</strong></span>
+                            <a href="#appointment" class="service-btn">Book Now</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="service-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="service-image">
+                        <img src="https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?w=400&auto=format&fit=crop&q=80" alt="Brake Service">
+                        <div class="service-tag">Safety</div>
+                    </div>
+                    <div class="service-content">
+                        <div class="service-icon">
+                            <i class="fas fa-compact-disc"></i>
+                        </div>
+                        <h3>Brake Service</h3>
+                        <p>Complete brake inspection, repair, and replacement services for your safety.</p>
+                        <ul class="service-list">
+                            <li><i class="fas fa-check"></i> Brake Pad Replacement</li>
+                            <li><i class="fas fa-check"></i> Rotor Resurfacing</li>
+                            <li><i class="fas fa-check"></i> Brake Fluid Flush</li>
+                        </ul>
+                        <div class="service-footer">
+                            <span class="service-price">From <strong>$149.99</strong></span>
+                            <a href="#appointment" class="service-btn">Book Now</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="service-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="service-image">
+                        <img src="https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?w=400&auto=format&fit=crop&q=80" alt="Engine Repair">
+                        <div class="service-tag">Expert</div>
+                    </div>
+                    <div class="service-content">
+                        <div class="service-icon">
+                            <i class="fas fa-cogs"></i>
+                        </div>
+                        <h3>Engine Repair</h3>
+                        <p>Expert diagnosis and repair of all engine problems by certified mechanics.</p>
+                        <ul class="service-list">
+                            <li><i class="fas fa-check"></i> Computer Diagnostics</li>
+                            <li><i class="fas fa-check"></i> Engine Rebuilding</li>
+                            <li><i class="fas fa-check"></i> Performance Tuning</li>
+                        </ul>
+                        <div class="service-footer">
+                            <span class="service-price">From <strong>$199.99</strong></span>
+                            <a href="#appointment" class="service-btn">Book Now</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service 4 -->
+                <div class="service-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="service-image">
+                        <img src="https://images.unsplash.com/photo-1565043666747-69f6646db940?w=400&auto=format&fit=crop&q=80" alt="Transmission Service">
+                        <div class="service-tag">Specialist</div>
+                    </div>
+                    <div class="service-content">
+                        <div class="service-icon">
+                            <i class="fas fa-wrench"></i>
+                        </div>
+                        <h3>Transmission</h3>
+                        <p>Manual and automatic transmission service, repair, and rebuilding.</p>
+                        <ul class="service-list">
+                            <li><i class="fas fa-check"></i> Fluid Exchange</li>
+                            <li><i class="fas fa-check"></i> Clutch Repair</li>
+                            <li><i class="fas fa-check"></i> Complete Rebuild</li>
+                        </ul>
+                        <div class="service-footer">
+                            <span class="service-price">From <strong>$89.99</strong></span>
+                            <a href="#appointment" class="service-btn">Book Now</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service 5 -->
+                <div class="service-card" data-aos="fade-up" data-aos-delay="400">
+                    <div class="service-image">
+                        <img src="https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?w=400&auto=format&fit=crop&q=80" alt="AC Service">
+                        <div class="service-tag">Comfort</div>
+                    </div>
+                    <div class="service-content">
+                        <div class="service-icon">
+                            <i class="fas fa-snowflake"></i>
+                        </div>
+                        <h3>AC Service</h3>
+                        <p>Stay cool with our complete AC inspection, repair, and recharge services.</p>
+                        <ul class="service-list">
+                            <li><i class="fas fa-check"></i> AC Recharge</li>
+                            <li><i class="fas fa-check"></i> Leak Detection</li>
+                            <li><i class="fas fa-check"></i> Compressor Repair</li>
+                        </ul>
+                        <div class="service-footer">
+                            <span class="service-price">From <strong>$79.99</strong></span>
+                            <a href="#appointment" class="service-btn">Book Now</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service 6 -->
+                <div class="service-card" data-aos="fade-up" data-aos-delay="500">
+                    <div class="service-image">
+                        <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&auto=format&fit=crop&q=80" alt="Tire Service">
+                        <div class="service-tag">Essential</div>
+                    </div>
+                    <div class="service-content">
+                        <div class="service-icon">
+                            <i class="fas fa-ring"></i>
+                        </div>
+                        <h3>Tire Service</h3>
+                        <p>Complete tire sales, installation, rotation, and balancing services.</p>
+                        <ul class="service-list">
+                            <li><i class="fas fa-check"></i> New Tire Sales</li>
+                            <li><i class="fas fa-check"></i> Wheel Alignment</li>
+                            <li><i class="fas fa-check"></i> Tire Rotation</li>
+                        </ul>
+                        <div class="service-footer">
+                            <span class="service-price">From <strong>$29.99</strong></span>
+                            <a href="#appointment" class="service-btn">Book Now</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-wrapper">
+                <div class="about-images">
+                    <div class="about-img-main">
+                        <img src="https://images.unsplash.com/photo-1632245889029-e406faaa34cd?w=600&auto=format&fit=crop&q=80" alt="Auto Shop">
+                    </div>
+                    <div class="about-img-secondary">
+                        <img src="https://images.unsplash.com/photo-1625047509248-ec889cbff17f?w=400&auto=format&fit=crop&q=80" alt="Mechanic Working">
+                    </div>
+                    <div class="about-experience">
+                        <span class="exp-number">20+</span>
+                        <span class="exp-text">Years Experience</span>
+                    </div>
+                </div>
+                
+                <div class="about-content">
+                    <span class="section-badge">About Us</span>
+                    <h2 class="section-title">Your Trusted Auto Repair Partner Since 2004</h2>
+                    <p class="about-desc">
+                        ProAuto Garage has been serving the community with honest, reliable, and professional 
+                        automotive services. Our commitment to excellence and customer satisfaction has made 
+                        us the preferred choice for thousands of vehicle owners.
+                    </p>
+                    
+                    <div class="about-features">
+                        <div class="about-feature">
+                            <div class="feature-check">
+                                <i class="fas fa-check"></i>
+                            </div>
+                            <div class="feature-info">
+                                <h4>Family Owned & Operated</h4>
+                                <p>Three generations of automotive expertise serving our community.</p>
+                            </div>
+                        </div>
+                        <div class="about-feature">
+                            <div class="feature-check">
+                                <i class="fas fa-check"></i>
+                            </div>
+                            <div class="feature-info">
+                                <h4>State-of-the-Art Technology</h4>
+                                <p>Computer diagnostics and modern equipment for accurate repairs.</p>
+                            </div>
+                        </div>
+                        <div class="about-feature">
+                            <div class="feature-check">
+                                <i class="fas fa-check"></i>
+                            </div>
+                            <div class="feature-info">
+                                <h4>Warranty Protection</h4>
+                                <p>12 months / 12,000 miles warranty on all repairs and parts.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="about-brands">
+                        <span>We Service All Brands:</span>
+                        <div class="brand-icons">
+                            <i class="fab fa-ford" title="Ford"></i>
+                            <i class="fab fa-chevrolet" title="Chevrolet"></i>
+                            <i class="fab fa-toyota" title="Toyota"></i>
+                            <i class="fab fa-honda" title="Honda"></i>
+                            <i class="fab fa-bmw" title="BMW"></i>
+                        </div>
+                    </div>
+                    
+                    <a href="#contact" class="btn btn-primary">
+                        <i class="fas fa-phone-alt"></i>
+                        <span>Get In Touch</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Our Work</span>
+                <h2 class="section-title">Workshop Gallery</h2>
+                <p class="section-desc">Take a look at our state-of-the-art facility</p>
+            </div>
+            
+            <div class="gallery-grid">
+                <div class="gallery-item large">
+                    <img src="https://images.unsplash.com/photo-1580273916550-e323be2ae537?w=800&auto=format&fit=crop&q=80" alt="Luxury Car">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-expand"></i>
+                        <h4>Luxury Car Service</h4>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1625047509248-ec889cbff17f?w=400&auto=format&fit=crop&q=80" alt="Engine Work">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-expand"></i>
+                        <h4>Engine Specialist</h4>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&auto=format&fit=crop&q=80" alt="Tire Service">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-expand"></i>
+                        <h4>Tire Service</h4>
+                    </div>
+                </div>
+                <div class="gallery-item tall">
+                    <img src="https://images.unsplash.com/photo-1632823469850-2f77dd9c7f93?w=400&auto=format&fit=crop&q=80" alt="Workshop">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-expand"></i>
+                        <h4>Modern Workshop</h4>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1607860108855-64acf2078ed9?w=400&auto=format&fit=crop&q=80" alt="Diagnostics">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-expand"></i>
+                        <h4>Diagnostics</h4>
+                    </div>
+                </div>
+                <div class="gallery-item wide">
+                    <img src="https://images.unsplash.com/photo-1632245889029-e406faaa34cd?w=800&auto=format&fit=crop&q=80" alt="Team">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-expand"></i>
+                        <h4>Expert Team</h4>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Section -->
+    <section class="process">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">How It Works</span>
+                <h2 class="section-title">Our Simple Process</h2>
+                <p class="section-desc">Getting your car serviced has never been easier</p>
+            </div>
+            
+            <div class="process-steps">
+                <div class="process-step">
+                    <div class="step-number">01</div>
+                    <div class="step-icon">
+                        <i class="fas fa-calendar-check"></i>
+                    </div>
+                    <h3>Book Appointment</h3>
+                    <p>Schedule online or call us to book your service appointment</p>
+                </div>
+                
+                <div class="process-line"></div>
+                
+                <div class="process-step">
+                    <div class="step-number">02</div>
+                    <div class="step-icon">
+                        <i class="fas fa-search"></i>
+                    </div>
+                    <h3>Vehicle Inspection</h3>
+                    <p>Our experts perform thorough diagnosis and inspection</p>
+                </div>
+                
+                <div class="process-line"></div>
+                
+                <div class="process-step">
+                    <div class="step-number">03</div>
+                    <div class="step-icon">
+                        <i class="fas fa-tools"></i>
+                    </div>
+                    <h3>Expert Repair</h3>
+                    <p>Professional service with genuine parts and warranty</p>
+                </div>
+                
+                <div class="process-line"></div>
+                
+                <div class="process-step">
+                    <div class="step-number">04</div>
+                    <div class="step-icon">
+                        <i class="fas fa-car"></i>
+                    </div>
+                    <h3>Quality Check</h3>
+                    <p>Final inspection and test drive before delivery</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="pricing">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Pricing</span>
+                <h2 class="section-title">Maintenance Packages</h2>
+                <p class="section-desc">Choose the perfect plan for your vehicle</p>
+            </div>
+            
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <div class="pricing-icon">
+                            <i class="fas fa-car"></i>
+                        </div>
+                        <h3>Basic Care</h3>
+                        <div class="pricing-price">
+                            <span class="currency">$</span>
+                            <span class="amount">29</span>
+                            <span class="period">/month</span>
+                        </div>
+                    </div>
+                    <ul class="pricing-features">
+                        <li><i class="fas fa-check"></i> Oil Change (4x/year)</li>
+                        <li><i class="fas fa-check"></i> Tire Rotation</li>
+                        <li><i class="fas fa-check"></i> Basic Inspection</li>
+                        <li><i class="fas fa-check"></i> Fluid Top-ups</li>
+                        <li><i class="fas fa-check"></i> 10% Parts Discount</li>
+                        <li class="disabled"><i class="fas fa-times"></i> Priority Service</li>
+                        <li class="disabled"><i class="fas fa-times"></i> Loaner Vehicle</li>
+                    </ul>
+                    <a href="#appointment" class="btn btn-outline">Choose Plan</a>
+                </div>
+                
+                <div class="pricing-card featured">
+                    <div class="popular-badge">Most Popular</div>
+                    <div class="pricing-header">
+                        <div class="pricing-icon">
+                            <i class="fas fa-car-side"></i>
+                        </div>
+                        <h3>Premium Care</h3>
+                        <div class="pricing-price">
+                            <span class="currency">$</span>
+                            <span class="amount">59</span>
+                            <span class="period">/month</span>
+                        </div>
+                    </div>
+                    <ul class="pricing-features">
+                        <li><i class="fas fa-check"></i> Everything in Basic</li>
+                        <li><i class="fas fa-check"></i> Brake Inspection</li>
+                        <li><i class="fas fa-check"></i> Battery Service</li>
+                        <li><i class="fas fa-check"></i> AC Check</li>
+                        <li><i class="fas fa-check"></i> 20% Parts Discount</li>
+                        <li><i class="fas fa-check"></i> Priority Service</li>
+                        <li class="disabled"><i class="fas fa-times"></i> Loaner Vehicle</li>
+                    </ul>
+                    <a href="#appointment" class="btn btn-primary">Choose Plan</a>
+                </div>
+                
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <div class="pricing-icon">
+                            <i class="fas fa-truck-monster"></i>
+                        </div>
+                        <h3>Ultimate Care</h3>
+                        <div class="pricing-price">
+                            <span class="currency">$</span>
+                            <span class="amount">99</span>
+                            <span class="period">/month</span>
+                        </div>
+                    </div>
+                    <ul class="pricing-features">
+                        <li><i class="fas fa-check"></i> Everything in Premium</li>
+                        <li><i class="fas fa-check"></i> Engine Diagnostics</li>
+                        <li><i class="fas fa-check"></i> Transmission Service</li>
+                        <li><i class="fas fa-check"></i> Free Towing</li>
+                        <li><i class="fas fa-check"></i> 30% Parts Discount</li>
+                        <li><i class="fas fa-check"></i> Priority Service</li>
+                        <li><i class="fas fa-check"></i> Loaner Vehicle</li>
+                    </ul>
+                    <a href="#appointment" class="btn btn-outline">Choose Plan</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section id="team" class="team">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Our Team</span>
+                <h2 class="section-title">Meet Our Expert Mechanics</h2>
+                <p class="section-desc">Certified professionals dedicated to your vehicle's health</p>
+            </div>
+            
+            <div class="team-grid">
+                <div class="team-card">
+                    <div class="team-image">
+                        <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?w=400&h=400&fit=crop&q=80" alt="John Anderson">
+                        <div class="team-overlay">
+                            <div class="team-social">
+                                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                                <a href="#"><i class="fab fa-twitter"></i></a>
+                                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="team-info">
+                        <h3>John Anderson</h3>
+                        <span class="team-role">Master Technician</span>
+                        <p>25+ Years Experience</p>
+                        <div class="team-skills">
+                            <span>Engine Expert</span>
+                            <span>Diagnostics</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="team-card">
+                    <div class="team-image">
+                        <img src="https://images.unsplash.com/photo-1556157382-97eda2d62296?w=400&h=400&fit=crop&q=80" alt="Mike Rodriguez">
+                        <div class="team-overlay">
+                            <div class="team-social">
+                                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                                <a href="#"><i class="fab fa-twitter"></i></a>
+                                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="team-info">
+                        <h3>Mike Rodriguez</h3>
+                        <span class="team-role">Engine Specialist</span>
+                        <p>15+ Years Experience</p>
+                        <div class="team-skills">
+                            <span>Performance</span>
+                            <span>Tuning</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="team-card">
+                    <div class="team-image">
+                        <img src="https://images.unsplash.com/photo-1594744803329-e58b31de8bf5?w=400&h=400&fit=crop&q=80" alt="Sarah Chen">
+                        <div class="team-overlay">
+                            <div class="team-social">
+                                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                                <a href="#"><i class="fab fa-twitter"></i></a>
+                                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="team-info">
+                        <h3>Sarah Chen</h3>
+                        <span class="team-role">Electrical Expert</span>
+                        <p>12+ Years Experience</p>
+                        <div class="team-skills">
+                            <span>Electronics</span>
+                            <span>Hybrid</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="team-card">
+                    <div class="team-image">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=400&fit=crop&q=80" alt="David Kim">
+                        <div class="team-overlay">
+                            <div class="team-social">
+                                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                                <a href="#"><i class="fab fa-twitter"></i></a>
+                                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="team-info">
+                        <h3>David Kim</h3>
+                        <span class="team-role">Transmission Specialist</span>
+                        <p>18+ Years Experience</p>
+                        <div class="team-skills">
+                            <span>Manual</span>
+                            <span>Automatic</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials">
+        <div class="testimonials-bg">
+            <img src="https://images.unsplash.com/photo-1625047509168-a7026f36de04?w=1920&auto=format&fit=crop&q=80" alt="Background">
+        </div>
+        <div class="container">
+            <div class="section-header light">
+                <span class="section-badge">Testimonials</span>
+                <h2 class="section-title">What Our Customers Say</h2>
+                <p class="section-desc">Real reviews from real customers</p>
+            </div>
+            
+            <div class="testimonials-wrapper">
+                <div class="testimonials-slider" id="testimonials-slider">
+                    <div class="testimonial-card active">
+                        <div class="testimonial-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">"Best auto shop in town! They diagnosed and fixed my car's issue quickly and at a fair price. The staff is friendly and professional. Highly recommend!"</p>
+                        <div class="testimonial-author">
+                            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=100&h=100&fit=crop&q=80" alt="Robert Johnson">
+                            <div class="author-info">
+                                <h4>Robert Johnson</h4>
+                                <span>Honda Accord Owner</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="testimonial-card">
+                        <div class="testimonial-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">"I've been bringing my cars here for years. They're honest, reliable, and their prices are competitive. They always explain what needs to be done before starting work."</p>
+                        <div class="testimonial-author">
+                            <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&h=100&fit=crop&q=80" alt="Emily Davis">
+                            <div class="author-info">
+                                <h4>Emily Davis</h4>
+                                <span>Toyota Camry Owner</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="testimonial-card">
+                        <div class="testimonial-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">"Emergency service saved my day! They came to help when my car broke down and got me back on the road quickly. True professionals who care about their customers!"</p>
+                        <div class="testimonial-author">
+                            <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&h=100&fit=crop&q=80" alt="Michael Brown">
+                            <div class="author-info">
+                                <h4>Michael Brown</h4>
+                                <span>Ford F-150 Owner</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-nav">
+                    <button class="nav-btn prev" id="prevBtn"><i class="fas fa-chevron-left"></i></button>
+                    <div class="testimonial-dots" id="testimonial-dots">
+                        <span class="dot active"></span>
+                        <span class="dot"></span>
+                        <span class="dot"></span>
+                    </div>
+                    <button class="nav-btn next" id="nextBtn"><i class="fas fa-chevron-right"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Appointment Section -->
+    <section id="appointment" class="appointment">
+        <div class="container">
+            <div class="appointment-wrapper">
+                <div class="appointment-info">
+                    <span class="section-badge">Book Service</span>
+                    <h2 class="section-title">Schedule Your Appointment</h2>
+                    <p>Get your vehicle serviced at your convenience. We'll contact you to confirm your booking.</p>
+                    
+                    <div class="info-cards">
+                        <div class="info-card">
+                            <div class="info-icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div class="info-content">
+                                <h4>Working Hours</h4>
+                                <p>Mon - Fri: 8AM - 6PM<br>Saturday: 9AM - 4PM<br>Sunday: Emergency Only</p>
+                            </div>
+                        </div>
+                        
+                        <div class="info-card">
+                            <div class="info-icon">
+                                <i class="fas fa-phone-alt"></i>
+                            </div>
+                            <div class="info-content">
+                                <h4>Call Us</h4>
+                                <p>Main: (555) 123-4567<br>Emergency: (555) 987-6543</p>
+                            </div>
+                        </div>
+                        
+                        <div class="info-card">
+                            <div class="info-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="info-content">
+                                <h4>Location</h4>
+                                <p>123 Auto Service Lane<br>Mechanic City, MC 12345</p>
+                            </div>
+                        </div>
+                        
+                        <div class="info-card special">
+                            <div class="info-icon">
+                                <i class="fas fa-tags"></i>
+                            </div>
+                            <div class="info-content">
+                                <h4>Special Offer</h4>
+                                <p>Get 20% OFF your first service!<br>Use code: <strong>FIRST20</strong></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="appointment-form-wrapper">
+                    <form class="appointment-form" id="appointmentForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label><i class="fas fa-user"></i> Full Name</label>
+                                <input type="text" name="name" placeholder="John Doe" required>
+                            </div>
+                            <div class="form-group">
+                                <label><i class="fas fa-envelope"></i> Email</label>
+                                <input type="email" name="email" placeholder="john@example.com" required>
+                            </div>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label><i class="fas fa-phone"></i> Phone</label>
+                                <input type="tel" name="phone" placeholder="(555) 123-4567" required>
+                            </div>
+                            <div class="form-group">
+                                <label><i class="fas fa-car"></i> Vehicle</label>
+                                <input type="text" name="vehicle" placeholder="2020 Honda Accord" required>
+                            </div>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label><i class="fas fa-wrench"></i> Service Type</label>
+                                <select name="service" required>
+                                    <option value="">Select Service</option>
+                                    <option value="oil-change">Oil Change</option>
+                                    <option value="brake-service">Brake Service</option>
+                                    <option value="engine-repair">Engine Repair</option>
+                                    <option value="transmission">Transmission</option>
+                                    <option value="ac-service">AC Service</option>
+                                    <option value="tire-service">Tire Service</option>
+                                    <option value="inspection">General Inspection</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label><i class="fas fa-calendar"></i> Preferred Date</label>
+                                <input type="date" name="date" required>
+                            </div>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label><i class="fas fa-clock"></i> Preferred Time</label>
+                                <select name="time" required>
+                                    <option value="">Select Time</option>
+                                    <option value="08:00">8:00 AM</option>
+                                    <option value="09:00">9:00 AM</option>
+                                    <option value="10:00">10:00 AM</option>
+                                    <option value="11:00">11:00 AM</option>
+                                    <option value="12:00">12:00 PM</option>
+                                    <option value="13:00">1:00 PM</option>
+                                    <option value="14:00">2:00 PM</option>
+                                    <option value="15:00">3:00 PM</option>
+                                    <option value="16:00">4:00 PM</option>
+                                    <option value="17:00">5:00 PM</option>
+                                </select>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label><i class="fas fa-comment"></i> Additional Notes</label>
+                            <textarea name="notes" rows="4" placeholder="Describe your vehicle's issue..."></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary btn-block">
+                            <i class="fas fa-calendar-check"></i>
+                            <span>Book Appointment</span>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <span class="section-badge">Contact Us</span>
+                    <h2 class="section-title">Get In Touch</h2>
+                    <p>Have questions? Need emergency service? We're here to help 24/7.</p>
+                    
+                    <div class="contact-items">
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Address</h4>
+                                <p>123 Auto Service Lane<br>Mechanic City, MC 12345</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-phone-alt"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Phone</h4>
+                                <p>Main: (555) 123-4567<br>Emergency: (555) 987-6543</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Email</h4>
+                                <p>info@proautogarage.com<br>support@proautogarage.com</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                
+                <div class="contact-map">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3024.2219901290355!2d-74.00369368400567!3d40.71312937933185!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c25a23e28c1191%3A0x49f75d3281df052a!2s150%20Park%20Row%2C%20New%20York%2C%20NY%2010007%2C%20USA!5e0!3m2!1sen!2s!4v1628000000000!5m2!1sen!2s" 
+                        width="100%" 
+                        height="100%" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <i class="fas fa-car-side"></i>
+                        <span>ProAuto Garage</span>
+                    </div>
+                    <p>Your trusted partner for all automotive needs. Quality service, honest pricing, and customer satisfaction guaranteed.</p>
+                    <div class="footer-social">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#pricing">Pricing</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#services">Oil Change</a></li>
+                        <li><a href="#services">Brake Service</a></li>
+                        <li><a href="#services">Engine Repair</a></li>
+                        <li><a href="#services">Transmission</a></li>
+                        <li><a href="#services">AC Service</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Newsletter</h4>
+                    <p>Subscribe for special offers and tips</p>
+                    <form class="newsletter-form" id="newsletterForm">
+                        <input type="email" placeholder="Your email" required>
+                        <button type="submit"><i class="fas fa-paper-plane"></i></button>
+                    </form>
+                    <div class="payment-methods">
+                        <i class="fab fa-cc-visa"></i>
+                        <i class="fab fa-cc-mastercard"></i>
+                        <i class="fab fa-cc-amex"></i>
+                        <i class="fab fa-cc-paypal"></i>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 ProAuto Garage. All rights reserved.</p>
+                <div class="footer-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Sitemap</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <!-- WhatsApp Float Button -->
+    <a href="https://wa.me/15551234567" class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+        <button class="lightbox-close"><i class="fas fa-times"></i></button>
+        <img src="" alt="Lightbox Image">
+    </div>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast">
+        <i class="fas fa-check-circle"></i>
+        <span class="toast-message">Message sent successfully!</span>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
